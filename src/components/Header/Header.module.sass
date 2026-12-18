@@ -1,0 +1,61 @@
+@use "@/styles/abstracts/mixins" as *
+@use "@/styles/abstracts/variables" as *
+
+.header
+
+.header__nav
+  width: 100vw
+  height: 100px
+  padding-top: 30px
+
+  @include flex-center
+
+.header__list
+  padding: 3px
+
+  @include flex-center
+  gap: 10px
+
+  border-radius: 20px
+  border: 1px solid $primary-color-50
+
+.header__item
+
+.header__link
+  height: 30px
+  padding: 0 15px
+
+  @include flex-center
+  gap: 5px
+
+  border-radius: 20px
+  color: white
+  background-color: $primary-color-15
+
+  svg, span
+    font-size: 16px
+    color: $primary-color
+
+.header__home
+
+.header__about, .header__projects, .header__skills, .header__contact
+  padding: 0 7px
+  background-color: transparent
+  transition: .3s ease
+
+  &:hover
+    background-color: $primary-color-15
+
+  span
+    display: none
+
+.header__about
+  svg
+    font-size: 18px
+
+.header__projects
+
+.header__skills
+
+.header__contact
+  margin-right: 13px
