@@ -1,5 +1,7 @@
+import Header from "@/components/Header/Header"
+
 function Home() {
-  return <div>fdfdf</div>
+  return <Header />
 }
 
 export default Home
