@@ -1,0 +1,153 @@
+@use "@/styles/abstracts/variables" as *
+@use "@/styles/abstracts/mixins" as *
+  
+.home
+  width: 100vw
+  height: 100vh
+  padding-top: 100px
+
+.home__content
+  padding: 80px 30px 0 100px
+  display: grid
+  grid-template-columns: 1fr 1fr
+  // justify-content: space-between
+
+  // background: blue
+
+.home__info
+  // background: green
+
+.home__title-container
+
+.home__title
+  display: flex
+  flex-direction: column
+  color: $secondary-color
+  // background: blue
+
+  span
+    &:first-child
+      margin-left: 5px
+      font-size: 34px
+      font-family: $zilla-bold
+      color: $primary-color
+
+      &::before,
+      &::after
+        content: ""
+        display: inline-block
+        width: 0.35em
+        height: 1.13em
+        vertical-align: -0.213em
+        background: currentColor
+
+    &:nth-child(2)
+      font-size: 120px
+      font-family: $belanosima-regular
+
+    &:last-child
+      padding-left: 280px
+      font-family: $rubik-doodle-regular
+      font-size: 37
+      letter-spacing: 1px
+      // background: green
+
+.home__about-container
+  width: 490px
+  margin-top: 30px
+  // background: red
+
+.home__about
+  line-height: 1.5em
+  color: $primary-color
+  font-size: 18px
+
+.home__nav
+  margin-top: 50px
+  display: flex
+  align-items: center
+  gap: 15px
+
+.home__project-section-link
+  width: 145px
+  height: 40px
+
+  @include flex-center
+  gap: 5px
+
+  border-radius: 5px
+  color: $primary-background-color
+  background-color: $primary-color
+
+  span
+    font-family: $rubik-semibold
+
+  svg
+    font-size: 14px
+
+.home__contact-section-link
+  width: 40px
+  height: 40px
+  border-radius: 50%
+  @include flex-center
+  border: 1px solid $primary-color
+
+  svg
+    color: $primary-color
+    font-size: 18px
+
+.home__visual
+  @include flex-center
+  position: relative
+  // background: red
+
+.home__tech-list
+  width: 430px
+  height: 430px
+  position: absolute
+  top: 50%
+  left: 50%
+  border-radius: 50%
+  transform: translate(-50%, -50%)
+  background: #ffffff2c
+
+  li
+    position: absolute
+    top: 50%
+    left: 50%
+    font-size: 29px
+
+    --angle: calc(360deg / var(--total) * var(--i))
+
+    transform: translate(-50%, -50%) rotate(var(--angle)) translateY(-200px) rotate(calc(-1 * var(--angle)))
+
+.home__image-container
+  width: 350px
+  height: 350px
+  @include flex-center
+  border-radius: 50%
+  border: 1px solid $primary-color
+
+
+.home__image-wrapper
+  width: 330px
+  height: 330px
+  border-radius: 50%
+  display: flex
+  align-items: flex-start
+  justify-content: center
+  overflow: hidden  
+  background-color: $secondary-color
+
+  img
+    width: 319px
+    height: 350px
+
+.home__professional-link-list
+
+.professional-link-item
+
+.home__professional-link
+  svg
+
+  span
