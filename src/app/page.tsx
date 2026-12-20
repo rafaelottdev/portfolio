@@ -1,7 +1,16 @@
 import Header from "@/components/Header/Header"
+import Home from "@/components/Home/Home"
 
-function Home() {
-  return <Header />
+function page() {
+  return (
+    <>
+      <Header />
+
+      <main>
+        <Home />
+      </main>
+    </>
+  )
 }
 
-export default Home
+export default page
