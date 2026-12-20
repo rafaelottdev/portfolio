@@ -1,6 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import type { CSSProperties } from "react"
+import { BiLogoTypescript } from "react-icons/bi"
 import { DiCss3, DiHtml5, DiReact } from "react-icons/di"
 import { FaArrowDown, FaBootstrap, FaFileAlt } from "react-icons/fa"
 import { FiMail } from "react-icons/fi"
@@ -11,20 +12,20 @@ import {
   IoLogoVue,
 } from "react-icons/io5"
 import { RiNextjsFill } from "react-icons/ri"
-import { SiSass, SiTypescript } from "react-icons/si"
+import { SiSass } from "react-icons/si"
 import styles from "./Home.module.sass"
 
 function Home() {
   const iconList = [
-    { svg: <DiHtml5 />, index: 0 },
-    { svg: <DiCss3 />, index: 1 },
-    { svg: <IoLogoJavascript />, index: 2 },
-    { svg: <SiTypescript />, index: 3 },
-    { svg: <DiReact />, index: 4 },
-    { svg: <IoLogoVue />, index: 5 },
-    { svg: <FaBootstrap />, index: 6 },
-    { svg: <SiSass />, index: 7 },
-    { svg: <RiNextjsFill />, index: 8 },
+    { svg: <DiHtml5 />, index: 0, ariaLabel: "HTML5" },
+    { svg: <DiCss3 />, index: 1, ariaLabel: "CSS3" },
+    { svg: <IoLogoJavascript />, index: 2, ariaLabel: "Javascript" },
+    { svg: <BiLogoTypescript />, index: 3, ariaLabel: "Typescript" },
+    { svg: <DiReact />, index: 4, ariaLabel: "React" },
+    { svg: <IoLogoVue />, index: 5, ariaLabel: "Vue" },
+    { svg: <FaBootstrap />, index: 6, ariaLabel: "Bootstrap" },
+    { svg: <SiSass />, index: 7, ariaLabel: "Sass" },
+    { svg: <RiNextjsFill />, index: 8, ariaLabel: "Nextjs" },
   ]
 
   return (
@@ -60,6 +61,7 @@ function Home() {
 
             <Link
               href="#contato"
+              aria-label="Ir para a seção contato"
               className={styles["home__contact-section-link"]}
             >
               <FiMail />
@@ -68,10 +70,14 @@ function Home() {
         </div>
 
         <div className={styles.home__visual}>
-          <ul className={styles["home__tech-list"]}>
+          <ul
+            aria-label="Tecnologias que utilizo"
+            className={styles["home__tech-list"]}
+          >
             {iconList.map((obj, _index, array) => (
               <li
                 key={obj.index}
+                aria-label={obj.ariaLabel}
                 style={
                   {
                     "--i": obj.index,
@@ -97,7 +103,10 @@ function Home() {
         </div>
       </div>
 
-      <ul className={styles["home__professional-link-list"]}>
+      <ul
+        aria-label="Redes profissionais"
+        className={styles["home__professional-link-list"]}
+      >
         <li className={styles["home__professional-link-item"]}>
           <Link
             href="https://github.com/rafaelottdev"
