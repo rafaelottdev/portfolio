@@ -95,8 +95,9 @@ function Home() {
               <Image
                 src="/img/my-image.png"
                 alt="Minha imagem"
-                width={200}
-                height={220}
+                loading="eager"
+                width={314}
+                height={345}
               />
             </div>
           </div>
