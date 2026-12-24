@@ -3,15 +3,20 @@
   
 .about
   width: 100%
+  padding-top: 60px
+
+.about-container
+  width: 100%
   padding: 0 0 0 115px
 
   display: grid
   grid-template-columns: 1fr 1fr
 
   background-color: $secondary-background-color
+  overflow: hidden
 
 .about__content
-  padding: 80px 0
+  padding: 50px 0
   color: $primary-color
 
 .about__section-title
@@ -46,6 +51,7 @@
     color: $secondary-color
 
   p
+    width: 635px
     padding-left: 20px
     line-height: 1.5em
     font-size: 18px
@@ -58,15 +64,26 @@
 .about__trajectory-content
 
 .about__visual
-  background: red
   position: relative
 
 .about__image-background
-  width: 100px
-  height: 100px
+  width: 420px
+  height: 420px
+
+  position: absolute
+  right: -77px
+  bottom: -170px
+
   border-radius: 50%
-  background-color: blue
+  background-color: $secondary-color-80
 
 .about__image-wrapper
-  
+  position: absolute
+  right: -22px
+  bottom: -58px
 
+  transform: rotate(-23deg)
+
+  img
+    width: 382px
+    height: 420px
