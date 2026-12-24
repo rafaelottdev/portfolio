@@ -7,7 +7,7 @@ function page() {
     <>
       <Header />
 
-      <main>
+      <main style={{ paddingBottom: "100px" }}>
         <Home />
 
         <About />
