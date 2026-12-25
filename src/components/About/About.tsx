@@ -46,6 +46,7 @@ function About() {
               alt="Minha imagem"
               width={314}
               height={345}
+              loading="eager"
               draggable="false"
             />
           </div>
