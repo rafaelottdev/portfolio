@@ -4,7 +4,7 @@ import styles from "./About.module.sass"
 function About() {
   return (
     <section id="sobre" className={styles.about}>
-      <div className={styles["about-container"]}>
+      <div className={styles.about__container}>
         <div className={styles.about__content}>
           <h2 className={styles["about__section-title"]}>Sobre Mim</h2>
 
@@ -43,7 +43,7 @@ function About() {
           <div className={styles["about__image-wrapper"]}>
             <Image
               src="/img/my-image.png"
-              alt="Minha imagem"
+              alt="Rafael Ott, desenvolvedor front-end"
               width={314}
               height={345}
               loading="eager"

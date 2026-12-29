@@ -3,7 +3,7 @@ import Link from "next/link"
 import type { CSSProperties } from "react"
 import { BiLogoTypescript } from "react-icons/bi"
 import { DiCss3, DiHtml5, DiReact } from "react-icons/di"
-import { FaArrowDown, FaBootstrap, FaFileAlt } from "react-icons/fa"
+import { FaBootstrap, FaFileAlt } from "react-icons/fa"
 import { FiMail } from "react-icons/fi"
 import {
   IoLogoGithub,
@@ -44,8 +44,8 @@ function Home() {
 
           <div className={styles["home__about-container"]}>
             <p className={styles.home__about}>
-              Estudo programação há 4 anos e estou estudando Java para atuar
-              como full-stack.
+              Atualmente, estudando Java e back-end para desenvolver aplicações
+              web de ponta a ponta.
             </p>
           </div>
 
@@ -55,8 +55,6 @@ function Home() {
               className={styles["home__project-section-link"]}
             >
               <span>Ver Projetos</span>
-
-              <FaArrowDown />
             </Link>
 
             <Link
@@ -94,7 +92,7 @@ function Home() {
             <div className={styles["home__image-wrapper"]}>
               <Image
                 src="/img/my-image.png"
-                alt="Minha imagem"
+                alt="Rafael Ott, desenvolvedor front-end"
                 loading="eager"
                 width={314}
                 height={345}
