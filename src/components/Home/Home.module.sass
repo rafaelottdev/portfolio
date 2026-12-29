@@ -53,11 +53,11 @@
   margin-top: 50px
   display: flex
   align-items: center
-  gap: 20px
+  gap: 15px
 
 .home__project-section-link
-  width: 145px
-  height: 40px
+  width: 125px
+  height: 38px
 
   @include flex-center
   gap: 5px
@@ -76,13 +76,13 @@
     font-family: $rubik-semibold
     font-size: 16px
 
-  svg
-    margin-top: 1px
-    font-size: 13px
+  // svg
+  //   margin-top: 1px
+  //   font-size: 13px
 
 .home__contact-section-link
-  width: 40px
-  height: 40px
+  width: 38px
+  height: 38px
   
   @include flex-center
   border-radius: 50%
@@ -121,7 +121,7 @@
     left: 50%
     
     --angle: calc(360deg / var(--total) * var(--i))
-    transform: translate(-50%, -50%) rotate(var(--angle)) translateY(-190px) rotate(calc(-1 * var(--angle)))
+    transform: translate(-50%, -50%) rotate(var(--angle)) translateY(-183px) rotate(calc(-1 * var(--angle)))
 
     font-size: 27px
     color: $primary-color-50
@@ -133,6 +133,7 @@
       font-size: 23px
 
     &:nth-child(4)
+      left: 51%
       font-size: 26px
 
     &:nth-child(5)
@@ -144,22 +145,23 @@
       font-size: 24px
 
     &:nth-child(7)
+      left: 49%
       font-size: 24px
 
     &:nth-child(8)
       font-size: 24px
 
 .home__image-container
-  width: 340px
-  height: 340px
+  width: 325px
+  height: 325px
   @include flex-center
 
   border-radius: 50%
   border: 1px solid $primary-color-50
 
 .home__image-wrapper
-  width: 320px
-  height: 320px
+  width: 310px
+  height: 310px
   padding-top: 3px
 
   display: flex
@@ -171,12 +173,12 @@
   background-color: $secondary-color-80
 
   img
-    width: 314px
-    height: 345px
+    width: 303px
+    height: 333px
     user-select: none
 
 .home__professional-link-list
-  margin-top: 60px
+  margin-top: 68px
   @include flex-center
   gap: 10px
 

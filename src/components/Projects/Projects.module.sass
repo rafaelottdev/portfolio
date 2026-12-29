@@ -1,0 +1,88 @@
+@use "@/styles/abstracts/variables" as *
+@use "@/styles/abstracts/mixins" as *
+  
+.projects
+  margin-top: 30px
+  padding-top: 60px
+
+.projects__container
+  padding: 0 115px 0 115px
+
+  display: flex
+  flex-direction: column
+  gap: 50px 
+
+.about__header
+  display: flex
+  align-items: flex-end
+  justify-content: space-between
+
+.about__title-container
+
+  h2
+    width: 95px
+    margin-bottom: 15px
+
+    font-size: 18px
+    font-family: $zilla-regular, sans-serif
+    font-weight: 400
+    font-synthesis: none
+    text-align: center
+    text-transform: uppercase
+
+    color: $primary-background-color
+    background-color: $primary-color
+
+  h3
+    font-size: 49px
+    font-family: $rubik-doodle-regular, sans-serif
+    font-weight: 400
+    font-synthesis: none
+    color: $secondary-color
+
+.about__nav
+  margin-bottom: 8px
+  padding: 3px
+
+  display: flex
+  gap: 3px
+
+  border-radius: 20px
+  border: 1px solid $primary-color-50
+
+.about__nav-button
+  padding: 5px 15px
+  font-size: 14px 
+
+  border-radius: 20px
+  cursor: pointer
+  color: $primary-color
+  background-color: transparent
+
+.about__nav-button--active
+  background-color: $primary-color-15
+
+.about__footer
+  @include flex-center
+  gap: 30px
+
+.about__line
+  width: 200px
+  height: 1px
+
+  border-radius: 20px
+  background-color: $primary-color-50
+
+
+.about__see-more-link
+  display: flex
+  align-items: center
+  gap: 5px
+
+  font-size: 12px
+  font-family: $rubik-medium, sans-serif
+  color: $primary-color
+
+  svg
+    transform: rotate(-145deg)
+    font-size: 10px
