@@ -1,0 +1,75 @@
+@use "@/styles/abstracts/variables" as *
+  
+.skill-card
+  min-height: 175px
+  height: 100%
+  padding: 20px
+
+  display: flex
+  gap: 15px
+
+  border-radius: 10px
+  background-color: $secondary-background-color
+
+.skill-card__icon-container
+  svg
+    font-size: 61px
+    color: $secondary-color
+
+.skill-card__content
+  display: flex
+  flex-direction: column
+  flex: 1
+  gap: 20px
+
+.skill-card__header
+  padding-top: 15px
+
+  display: flex
+  align-items: center
+  justify-content: space-between
+
+  color: $secondary-color
+
+.skill-card__title
+  font-size: 29px
+  font-family: $belanosima-regular, sans-serif
+  font-weight: 400
+  font-synthesis: none
+
+.skill-card__studying
+  display: flex
+  align-items: center
+  gap: 5px
+
+  div
+    width: 8px
+    height: 1px
+
+    border-radius: 10px
+    background-color: $secondary-color
+
+  span
+    font-size: 13px
+    font-family: $rubik-medium
+
+.skill-card__tech-list
+  display: flex
+  flex-wrap: wrap
+  column-gap: 10px
+  row-gap: 15px
+
+  li
+    height: 25px
+    padding: 0 15px
+
+    display: flex
+    align-items: center
+
+    font-size: 14px
+    font-family: $rubik-medium
+    letter-spacing: .2px
+
+    border: 1px solid $primary-color-50
+    border-radius: 20px
+    color: $primary-color
