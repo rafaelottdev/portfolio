@@ -1,7 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
-import { TbExternalLinkFilled } from "react-icons/tb"
 import { IoLogoGithub } from "react-icons/io5"
+import { TbExternalLinkFilled } from "react-icons/tb"
 import styles from "./ProjectCard.module.sass"
 
 interface techListProp {

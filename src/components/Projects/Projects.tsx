@@ -1,6 +1,6 @@
 import Link from "next/link"
-import ProjectCard from "@/components/ProjectCard/ProjectCard"
 import { FaArrowDown } from "react-icons/fa"
+import ProjectCard from "@/components/ProjectCard/ProjectCard"
 import styles from "./Projects.module.sass"
 
 function Projects() {
@@ -76,7 +76,7 @@ function Projects() {
           <h3>Em Destaque</h3>
         </div>
 
-        <ul className={styles["projects__list"]}>
+        <ul className={styles.projects__list}>
           {projects.map((project) => (
             <li key={project.id}>
               <ProjectCard
