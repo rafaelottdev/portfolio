@@ -1,6 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
-import { IoLogoGithub, IoLogoLinkedin } from "react-icons/io5"
+import { TbExternalLinkFilled } from "react-icons/tb"
+import { IoLogoGithub } from "react-icons/io5"
 import styles from "./ProjectCard.module.sass"
 
 interface techListProp {
@@ -59,7 +60,7 @@ function ProjectCard({
           target="_blank"
           className={styles["project-card__link"]}
         >
-          <IoLogoLinkedin />
+          <TbExternalLinkFilled />
 
           <span>Acessar site</span>
         </Link>

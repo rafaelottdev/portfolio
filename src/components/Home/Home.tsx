@@ -34,9 +34,9 @@ function Home() {
         <div className={styles.home__info}>
           <div className={styles["home__title-container"]}>
             <h1 className={styles.home__title}>
-              <span>Rafael Ott</span>
+              <span>Rafael Ott</span>{" "}
 
-              <span>Front End</span>
+              <span>Front End</span>{" "}
 
               <span>Developer</span>
             </h1>

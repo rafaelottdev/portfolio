@@ -1,24 +1,18 @@
 @use "@/styles/abstracts/variables" as *
 @use "@/styles/abstracts/mixins" as *
-  
+
 .projects
   margin-top: 30px
-  padding-top: 60px
+  padding: 30px 0
 
 .projects__container
   padding: 0 115px 0 115px
 
   display: flex
   flex-direction: column
-  gap: 50px 
+  gap: 50px
 
-.about__header
-  display: flex
-  align-items: flex-end
-  justify-content: space-between
-
-.about__title-container
-
+.projects__title-container
   h2
     width: 95px
     margin-bottom: 15px
@@ -40,48 +34,35 @@
     font-synthesis: none
     color: $secondary-color
 
-.about__nav
-  margin-bottom: 8px
-  padding: 3px
-
+.projects__list
   display: flex
-  gap: 3px
+  flex-direction: column
+  gap: 30px
 
-  border-radius: 20px
-  border: 1px solid $primary-color-50
-
-.about__nav-button
-  padding: 5px 15px
-  font-size: 14px 
-
-  border-radius: 20px
-  cursor: pointer
-  color: $primary-color
-  background-color: transparent
-
-.about__nav-button--active
-  background-color: $primary-color-15
-
-.about__footer
+.projects__footer
   @include flex-center
   gap: 30px
 
-.about__line
+  &:has(.projects__see-more-link:hover)
+    .projects__line
+      width: 0px
+
+.projects__line
   width: 200px
   height: 1px
 
   border-radius: 20px
-  background-color: $primary-color-50
+  background-color: $primary-color-30
+  transition: .3s
 
-
-.about__see-more-link
+.projects__see-more-link
   display: flex
   align-items: center
   gap: 5px
 
   font-size: 12px
   font-family: $rubik-medium, sans-serif
-  color: $primary-color
+  color: $primary-color-80
 
   svg
     transform: rotate(-145deg)
