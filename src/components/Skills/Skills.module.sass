@@ -1,0 +1,50 @@
+@use "@/styles/abstracts/variables" as *
+  
+.skills
+  padding: 90px 0 0 0
+
+.skills__container
+  padding: 0 115px 0 115px
+
+  display: flex
+  flex-direction: column
+  gap: 50px
+
+.skills__title-container
+  h2
+    width: 123px
+    margin-bottom: 15px
+
+    font-size: 18px
+    font-family: $zilla-regular, sans-serif
+    font-weight: 400
+    font-synthesis: none
+    text-align: center
+    text-transform: uppercase
+
+    color: $primary-background-color
+    background-color: $primary-color
+
+  h3
+    font-size: 49px
+    font-family: $rubik-doodle-regular, sans-serif
+    font-weight: 400
+    font-synthesis: none
+    color: $secondary-color
+
+.skills__category-list
+  display: grid
+  grid-template-columns: 1fr 1fr
+  grid-auto-rows: 1fr
+  gap: 30px
+
+  li
+    &:nth-child(2)
+      svg
+        margin-top: 4px
+        font-size: 54px
+
+    &:nth-child(3)
+      svg
+        margin-top: 3px
+        font-size: 54px
