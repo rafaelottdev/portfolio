@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { FaArrowDown } from "react-icons/fa"
+import { FaArrowUp } from "react-icons/fa6"
 import { FiMail, FiSend } from "react-icons/fi"
 import { LuGithub } from "react-icons/lu"
 import { SlSocialLinkedin } from "react-icons/sl"
@@ -23,14 +23,16 @@ function Contact() {
                   type="button"
                   className={styles["contact__email-button"]}
                 >
-                  <div className={styles["contact__link-icon"]}>
-                    <FiMail />
-                  </div>
+                  <div className={styles["contact__icon-title-container"]}>
+                    <div className={styles["contact__link-icon"]}>
+                      <FiMail />
+                    </div>
 
-                  <div className={styles["contact__link-title"]}>
-                    <span>Email</span>
+                    <div className={styles["contact__link-title"]}>
+                      <span>Email</span>
 
-                    <span>rafaelottdev@gmail.com</span>
+                      <span>rafaelottdev@gmail.com</span>
+                    </div>
                   </div>
 
                   <div className={styles["contact__navigation-icon"]}>
@@ -45,18 +47,20 @@ function Contact() {
                   target="_blank"
                   className={styles["contact__github-link"]}
                 >
-                  <div className={styles["contact__link-icon"]}>
-                    <LuGithub />
-                  </div>
+                  <div className={styles["contact__icon-title-container"]}>
+                    <div className={styles["contact__link-icon"]}>
+                      <LuGithub />
+                    </div>
 
-                  <div className={styles["contact__link-title"]}>
-                    <span>Github</span>
+                    <div className={styles["contact__link-title"]}>
+                      <span>Github</span>
 
-                    <span>github.com/rafaelottdev</span>
+                      <span>github.com/rafaelottdev</span>
+                    </div>
                   </div>
 
                   <div className={styles["contact__navigation-icon"]}>
-                    <FaArrowDown />
+                    <FaArrowUp />
                   </div>
                 </Link>
               </li>
@@ -67,18 +71,20 @@ function Contact() {
                   target="_blank"
                   className={styles["contact__linkedin-link"]}
                 >
-                  <div className={styles["contact__link-icon"]}>
-                    <SlSocialLinkedin />
-                  </div>
+                  <div className={styles["contact__icon-title-container"]}>
+                    <div className={styles["contact__link-icon"]}>
+                      <SlSocialLinkedin />
+                    </div>
 
-                  <div className={styles["contact__link-title"]}>
-                    <span>Linkedin</span>
+                    <div className={styles["contact__link-title"]}>
+                      <span>Linkedin</span>
 
-                    <span>linkedin.com/rafael-ott</span>
+                      <span>linkedin.com/rafael-ott</span>
+                    </div>
                   </div>
 
                   <div className={styles["contact__navigation-icon"]}>
-                    <FaArrowDown />
+                    <FaArrowUp />
                   </div>
                 </Link>
               </li>
@@ -93,21 +99,19 @@ function Contact() {
 
           <div className={styles["contact__form-container"]}>
             <form className={styles.contact__form}>
-              <div className={styles["contact__name-email-container"]}>
-                <div className={styles["contact__name-container"]}>
-                  <label htmlFor="">Nome</label>
-                  <input type="text" placeholder="Seu nome" />
-                </div>
+              <div className={styles["contact__name-container"]}>
+                <label htmlFor="">Nome</label>
+                <input type="text" placeholder="Seu nome" />
+              </div>
 
-                <div className={styles["contact__email-container"]}>
-                  <label htmlFor="">Email</label>
-                  <input type="email" placeholder="seu@gmail.com" />
-                </div>
+              <div className={styles["contact__email-container"]}>
+                <label htmlFor="">Email</label>
+                <input type="email" placeholder="seu@gmail.com" />
               </div>
 
               <div className={styles["contact__message-container"]}>
                 <label htmlFor="">Mensagem</label>
-                <input type="text" placeholder="Escreva sua mensagem" />
+                <textarea placeholder="Escreva sua mensagem"></textarea>
               </div>
 
               <div className={styles["contact__send-container"]}>
