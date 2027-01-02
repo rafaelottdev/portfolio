@@ -1,9 +1,9 @@
 @use "@/styles/abstracts/variables" as *
+@use "@/styles/abstracts/mixins" as *
   
 .contact
+  margin-top: 50px
   padding: 90px 0 0 0
-
-  // background: red
 
 .contact__container
   padding: 0 115px 0 115px
@@ -11,8 +11,6 @@
   display: flex
   flex-direction: column
   gap: 50px
-
-  // background: blue
 
 .contact__title-container
   h2
@@ -41,59 +39,195 @@
   justify-content: space-between
 
 .contact__links-container
+  display: flex
+  flex-direction: column
+  gap: 50px
 
 .contact__links-list
   display: flex
   flex-direction: column
-  gap: 10px
+  gap: 15px
 
 .contact__links-item
+  &:first-child
+    .contact__navigation-icon
+      svg
+        font-size: 19px
+
+  &:nth-child(2), &:nth-child(3)
+    .contact__navigation-icon
+      svg
+        transform: rotate(45deg)
 
 .contact__email-button, .contact__github-link, .contact__linkedin-link
+  width: 400px
+  height: 80px
+  padding: 0 15px
+
   display: flex
   align-items: center
+  justify-content: space-between
 
+  border-radius: 10px
   background-color: $secondary-background-color
+  transition: .3s
+
+  &:hover
+    transform: scale(1.03)
 
 .contact__email-button
+  cursor: pointer
 
-.contact__github-link
-
-.contact__linkedin-link
+.contact__icon-title-container
+  display: flex
+  gap: 10px
 
 .contact__link-icon
+  width: 43px
+  height: 43px
+
+  @include flex-center
+
+  border-radius: 50%
+  border: 1px solid $secondary-color
+
   svg
+    font-size: 18px
+    color: $secondary-color
 
 .contact__link-title
   display: flex
   flex-direction: column
+  gap: 5px
 
   span
+    color: $primary-color
+
+    &:first-child
+      font-size: 12px
+      text-align: left
+      text-transform: uppercase
+      letter-spacing: .2px
+
+    &:last-child
+      font-size: 16px
+      font-family: $rubik-medium, sans-serif
 
 .contact__navigation-icon
   svg
+    font-size: 18px
+    color: $primary-color
 
 .contact__available-container
+  width: 110px
+  padding: 5px 0
+
+  display: flex
+  align-items: center
+  justify-content: center
+  gap: 5px
+
+  border: 1px solid $primary-color
+  border-radius: 20px
+
   div
+    width: 8px
+    height: 8px
+
+    border-radius: 50%
+    background-color: $secondary-color
 
   span
+    font-size: 14px
+    color: $primary-color
 
 .contact__form-container
+  display: flex
+  align-items: center
 
 .contact__form
+  width: 600px
+  padding: 25px
+
+  display: grid
+  grid-template-columns: repeat(2, 1fr)
+  grid-template-rows: 61px 1fr 30px
+  column-gap: 20px
+  row-gap: 30px
+
+  border-radius: 10px
+  color: $primary-color
+  background-color: $secondary-background-color
 
 .contact__name-email-container
+  display: flex
+  gap: 20px    
 
-.contact__name-container
+.contact__name-container, .contact__email-container, .contact__message-container
+  display: flex
+  flex-direction: column
+  gap: 8px
 
-.contact__email-container
+  label
+    font-size: 16px
+    font-family: $rubik-medium
+
+  input
+    height: 35px
+
+  textarea
+    height: 110px
+
+    resize: none
+
+  input, textarea
+    padding: 5px
+    border-radius: 5px
+
+    font-size: 14px
+    font-family: $rubik-medium
+
+    color: $primary-color
+    border: 1px solid $primary-color-20
+    background-color: $primary-color-15
+
+    &::placeholder
+      font-family: $rubik-regular
+      color: $primary-color-80
 
 .contact__message-container
+  grid-column: span 2
 
 .contact__send-container
+  grid-column: span 2
+  display: flex
+  justify-content: space-between
+  align-items: center
+
   span
+    font-size: 14px
 
 .contact__send-button
+  width: 90px
+  height: 30px
+
+  @include flex-center
+  gap: 5px
+
+  cursor: pointer
+  border-radius: 5px
+  color: $secondary-background-color
+  background-color: $primary-color
+  transition: .3s
+
+  &:hover
+    border: 1px solid $primary-color
+    color: $primary-color
+    background-color: transparent
+
   span
+    font-size: 14px
+    font-family: $rubik-semibold, sans-serif
 
   svg
+    font-size: 14px
