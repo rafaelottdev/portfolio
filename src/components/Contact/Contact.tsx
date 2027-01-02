@@ -1,3 +1,5 @@
+"use client"
+
 import Link from "next/link"
 import { FaArrowUp } from "react-icons/fa6"
 import { FiMail, FiSend } from "react-icons/fi"
@@ -5,8 +7,25 @@ import { LuGithub } from "react-icons/lu"
 import { SlSocialLinkedin } from "react-icons/sl"
 import { TbCopy } from "react-icons/tb"
 import styles from "./Contact.module.sass"
+import { useState } from "react"
 
 function Contact() {
+  const email = "rafaelottdev@gmail.com"
+  const [copied, setCopied] = useState(false)
+
+  const handleCopy = async () => {
+    try {
+      await navigator.clipboard.writeText(email)
+      setCopied(true)
+
+      setTimeout(() => {
+        setCopied(false)
+      }, 1500)
+    } catch (error) {
+      console.error("Erro ao copiar:", error)
+    }
+  }
+
   return (
     <section id="contato" className={styles.contact}>
       <div className={styles.contact__container}>
@@ -22,6 +41,7 @@ function Contact() {
                 <button
                   type="button"
                   className={styles["contact__email-button"]}
+                  onClick={handleCopy}
                 >
                   <div className={styles["contact__icon-title-container"]}>
                     <div className={styles["contact__link-icon"]}>
@@ -31,7 +51,7 @@ function Contact() {
                     <div className={styles["contact__link-title"]}>
                       <span>Email</span>
 
-                      <span>rafaelottdev@gmail.com</span>
+                      <span>{copied ? "Copiado, é só colar!" : email}</span>
                     </div>
                   </div>
 
