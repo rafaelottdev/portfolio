@@ -1,13 +1,13 @@
 "use client"
 
 import Link from "next/link"
+import { useState } from "react"
 import { FaArrowUp } from "react-icons/fa6"
 import { FiMail, FiSend } from "react-icons/fi"
 import { LuGithub } from "react-icons/lu"
 import { SlSocialLinkedin } from "react-icons/sl"
 import { TbCopy } from "react-icons/tb"
 import styles from "./Contact.module.sass"
-import { useState } from "react"
 
 function Contact() {
   const email = "rafaelottdev@gmail.com"
